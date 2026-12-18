@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Route, Routes } from 'react-router-dom';
+import { Link, Route, Routes } from 'react-router-dom';
 import Sidebar from './Sidebar';
 import Header from './Header';
 import Dashboard from '../../features/dashboard/pages/DashboardPage';
@@ -33,7 +33,7 @@ export default function AdminLayout() {
           <Route path="/notifications" element={<NotificationsPage />} />
           <Route path="/reports" element={<ReportsPage />} />
           <Route path="/settings" element={<SettingsPage />} />
-          <Route path="*" element={<Dashboard />} />
+          <Route path="*" element={<section className="panel" role="status"><h2>Page not found</h2><p>The page you requested does not exist.</p><Link to="/">Return to dashboard</Link></section>} />
         </Routes>
       </div>
     </main>
